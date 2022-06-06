@@ -9,8 +9,8 @@
 <summary>Scrum</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
-## 테스트 제목
-테스트 내용
+* 테스트 제목
+
 </details>
 
 ## Ground Rule
