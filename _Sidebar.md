@@ -4,6 +4,12 @@
 * Feature list
 * Demo
 
+## ⚖️ Ground Rule
+* Team Rule
+* GitHub Rule
+* Commit Convention
+* Coding Convention
+
 ## 🌀 Agile Process
 <details>
 <summary>Scrum</summary>
@@ -12,13 +18,3 @@
 * 테스트 제목
 
 </details>
-
-## Ground Rule
-* Team Rule
-* GitHub Rule
-* Commit Convention
-* Coding Convention
-
-
-
-
