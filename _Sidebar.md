@@ -5,7 +5,7 @@
 * Demo
 
 ## ⚖️ Ground Rule
-* [Team Rule](Ground Rule)
+* [Team Rule](Team_Rule)
 * GitHub Rule
 * Commit Convention
 * Coding Convention
