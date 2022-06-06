@@ -1,4 +1,4 @@
-# 🏠 Home
+# 🏠 [Home](Home)
 ## 📅 Planning
 * Skill spec
 * Feature list
