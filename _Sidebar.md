@@ -7,7 +7,7 @@
 
 ## ⚖️ Ground Rule
 * [Team Rule](Team_Rule)
-* [Naming Convention](Naming Convention)
+* [Naming Convention](Naming_Convention)
 * [Commit Rule](Commit Rule)
 * [Feature Branch Naming Rule](Feature Branch Naming Rule)
 
