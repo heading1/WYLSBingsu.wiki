@@ -7,9 +7,9 @@
 
 ## ⚖️ Ground Rule
 * [Team Rule](Team_Rule)
-* GitHub Rule
-* Commit Convention
-* Coding Convention
+* [Naming Convention](Naming Convention)
+* [Commit Rule](Commit Rule)
+* [Feature Branch Naming Rule](Feature Branch Naming Rule)
 
 ## 🌀 Agile Process
 <details>
