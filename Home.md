@@ -7,7 +7,7 @@
 | Role               | Name   | Email   |
 | ------------------ | ------ | ------- |
 | 프론트엔드 개발자   | 정진우 | wwo1278@gmail.com |
-| 프론트엔드 개발자   | 박노준 | [Email] |
+| 프론트엔드 개발자   | 박노준 | pnj1118@gmail.com |
 | 백엔드 개발자      | 김지호 | [Email] |
 
 ## Responsibilities
