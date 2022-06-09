@@ -1,6 +1,3 @@
-# 
-
-# **Commit Rule**
 
 **Commit Type**
 
