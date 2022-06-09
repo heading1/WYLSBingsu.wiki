@@ -1,5 +1,6 @@
 # 🏠 [Home](Home)
 ## 📅 Planning
+* 기획(기획)
 * Skill spec
 * Feature list
 * Demo
