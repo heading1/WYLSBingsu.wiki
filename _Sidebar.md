@@ -8,8 +8,8 @@
 ## ⚖️ Ground Rule
 * [Team Rule](Team_Rule)
 * [Naming Convention](Naming_Convention)
-* [Commit Rule](Commit Rule)
-* [Feature Branch Naming Rule](Feature Branch Naming Rule)
+* [Commit Rule](Commit_Rule)
+* [Feature Branch Naming Rule](Feature_Branch_Naming_Rule)
 
 ## 🌀 Agile Process
 <details>
