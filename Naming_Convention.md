@@ -5,7 +5,7 @@
 
 **변수, 함수 : camelCase**
 
-**컴포넌트 : PascalCase**
+**컴포넌트, 파일 : PascalCase**
 
 **상수 : UPPERCASE_SNAKE_CASE**
 
