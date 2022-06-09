@@ -1,4 +1,3 @@
-# **Naming Convention**
 
 > 아래의 규칙을 준수합니다.
 > 
