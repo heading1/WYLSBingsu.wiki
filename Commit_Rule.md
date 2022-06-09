@@ -19,16 +19,3 @@
 
 - '[#issue_number]{type}: {commit 내용}'의 형태로 라인을 작성합니다.
 - commit 내용은 한글, 영어의 제한 없이 자유롭게 작성할 수 있습니다.
-
-# **Naming Convention**
-
-> 아래의 규칙을 준수합니다.
-> 
-
-**변수, 함수 : camelCase**
-
-**컴포넌트 : PascalCase**
-
-**상수 : UPPERCASE_SNAKE_CASE**
-
-**폴더 : kebab-case**
