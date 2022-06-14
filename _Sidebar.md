@@ -16,6 +16,6 @@
 <summary>Scrum</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
-* 테스트 제목
+* [2022-06-14-daliy-scrum](2022-06-14-daliy-scrum)
 
 </details>
