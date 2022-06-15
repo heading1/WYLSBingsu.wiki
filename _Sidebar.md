@@ -7,7 +7,7 @@
 
 ## ⚖️ Ground Rule
 * [Team Rule](Team_Rule)
-* [Code Style](Code_Style)
+* [Code Style](Code Style)
 * [Commit Rule](Commit_Rule)
 * [Feature Branch Naming Rule](Feature_Branch_Naming_Rule)
 
