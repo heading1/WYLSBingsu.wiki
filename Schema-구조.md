@@ -1,4 +1,4 @@
-# 프리뷰
+# UML Preview
 <img width="800" alt="Untitled (1)" src="https://user-images.githubusercontent.com/83265848/174078122-625d1fe2-c9dd-45be-a5ed-b03fb4a4e95a.png">
 
 ## User Schema
