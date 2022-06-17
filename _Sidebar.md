@@ -9,7 +9,7 @@
 * [Team Rule](Team_Rule)
 * [Code Style](Code_Style)
 * [Commit Rule](Commit_Rule)
-* [Naming Rule](Naming Convention)
+* [Naming Rule](Naming_Convention)
 * [Feature Branch Naming Rule](Feature_Branch_Naming_Rule)
 
 ## 🌀 Agile Process
