@@ -10,7 +10,7 @@
 * [Code Style](Code_Style)
 * [Commit Rule](Commit_Rule)
 * [Feature Branch Naming Rule](Feature_Branch_Naming_Rule)
-
+* [Naming Rule](Naming Rule)
 ## 🌀 Agile Process
 <details>
 <summary>Scrum</summary>
