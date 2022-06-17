@@ -1,5 +1,5 @@
 # UML Preview
-<img width="800" alt="Untitled (1)" src="https://user-images.githubusercontent.com/83265848/174078122-625d1fe2-c9dd-45be-a5ed-b03fb4a4e95a.png">
+<img width="1306" alt="Untitled (2)" src="https://user-images.githubusercontent.com/83265848/174200896-139fc779-3174-4f65-8de5-ce1380331a91.png">
 
 ## User Schema
 
