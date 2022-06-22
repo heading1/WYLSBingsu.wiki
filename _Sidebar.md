@@ -7,7 +7,7 @@
 
 
 ## 📖 명세서
-* [API-명세서](API-명세서)
+* [API 명세서](API-명세서)
 
 ## ⚖️ Ground Rule
 * [Team Rule](Team_Rule)
