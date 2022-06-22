@@ -8,7 +8,7 @@
 
 ## 📖 명세서
 * [API 명세서](API-명세서)
-   + [요청 상태](요청상태)
+   + [요청 상태](API-명세서_요청상태)
 
 ## ⚖️ Ground Rule
 * [Team Rule](Team_Rule)
