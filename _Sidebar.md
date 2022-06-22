@@ -8,7 +8,7 @@
 
 ## 📖 명세서
 * [API 명세서](API-명세서)
-   + [요청 상태](https://github.com/heading1/WYLSBingsu/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C#%EC%9A%94%EC%B2%AD%EC%83%81%ED%83%9C)
+   + [요청 상태](요청상태)
 
 ## ⚖️ Ground Rule
 * [Team Rule](Team_Rule)
