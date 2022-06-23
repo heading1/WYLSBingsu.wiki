@@ -81,6 +81,39 @@ https://{도메인}/user/register
     "password":"비밀번호",
 }
 ```
+# DELETE 유저 회원 탈퇴
+
+```ruby
+https://{도메인}/user
+
+```
+
+파라미터 |  
+-- | --
+없음 | 없음
+
+```Json
+{
+    "password":"비밀번호",
+}
+```
+# POST 임시비밀번호 발급
+
+```ruby
+https://{도메인}/user/password-auth
+
+```
+
+파라미터 |  
+-- | --
+없음 | 없음
+
+```Json
+{
+    "email":"이메일주소",
+    "emailAuthNumber":"인증번호",
+}
+```
 # POST 유저 이메일 발송
 
 ```ruby
@@ -111,7 +144,7 @@ https://{도메인}/user/mail-auth
 ```Json
 {
     "email":"이메일주소",
-    "authNumber":"인증번호",
+    "emailAuthNumber":"이메일 인증번호",
 }
 ```
 # GET 랜덤 유저 방문
@@ -139,7 +172,7 @@ https://{도메인}/article
 ```Json
 {
     "uniqueNumber":"빙수 주인 hashId값",
-    "ninckName":"이름",
+    "nickName":"이름",
     "content":"글내용",
     "toppingImage":"토핑이미지 s3주소",
 }
