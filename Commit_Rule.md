@@ -8,7 +8,7 @@
 - fix : 버그 수정 및 성능 개선 시 사용합니다.
 - merge : master / develop branch에 merge 해야 할 경우에 사용합니다.
 - refactor : 버그 수정 및 기능을 추가하지 않는 코드를 변경할 때 사용합니다.
-- setup : 폴더나 전체적인 구조 설정을 할 경우 사용합니다.- setup : 폴더나 전체적인 구조 설정을 할 경우 사용합니다.
+- setup : 폴더나 전체적인 구조 설정을 할 경우 사용합니다.
 - style : 코드 의미에 영향을 주지 않는 변경 사항을 추가할 때 사용합니다. (eslint 포매팅 수정, white space, formatting, colons)
 - wip(Work in process) : develop branch 가 자신보다 앞서 있을 경우, 현 작업 브랜치에 merge 할 때 사용합니다.
 
