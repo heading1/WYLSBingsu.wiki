@@ -1,20 +1,35 @@
 # ESlint
 ```json
 {
-  "env": {
-    "browser": true,
-    "es2021": true
-  },
-  "extends": ["naver", "prettier"],
+  "root": true,
+  "parser": "@typescript-eslint/parser",
+  "plugins": ["@typescript-eslint"],
+  "extends": [
+    "naver",
+    "eslint:recommended",
+    "@typescript-eslint/eslint-recommended",
+    "@typescript-eslint/recommended",
+    "prettier"
+  ],
   "parserOptions": {
+    "ecmaVersion": 2020,
+    "sourceType": "module",
     "ecmaFeatures": {
       "jsx": true
-    },
-    "ecmaVersion": "latest",
-    "sourceType": "module"
+    }
   },
-  "rules": {},
-  "root": true
+  "env": {
+    "browser": true
+  },
+  "settings": {
+    "import/parsers": {
+      "@typescript-eslint/parser": [".ts", ".tsx", ".js"]
+    },
+    "import/resolver": {
+      "typescript": "./tsconfig.json"
+    }
+  },
+  "rules": {}
 }
 ```
 
