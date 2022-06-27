@@ -46,7 +46,7 @@ https://{도메인}/user
 # PUT 유저 정보 수정
 
 ```ruby
-https://{도메인}/user
+https://{도메인}/user/
 
 ```
 
