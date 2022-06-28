@@ -43,7 +43,7 @@ https://{도메인}/user
     "password":"비밀번호",
 }
 ```
-# PATCT 유저 정보 수정
+# PATCH 유저 정보 수정
 
 ```ruby
 https://{도메인}/user/
