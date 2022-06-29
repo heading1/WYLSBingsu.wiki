@@ -79,6 +79,7 @@ https://{도메인}/user/register
     "email":"이메일주소",
     "nickname":"닉네임",
     "password":"비밀번호",
+    "emailAuthNumber":"이메일 인증번호",
 }
 ```
 # DELETE 유저 회원 탈퇴
@@ -130,7 +131,7 @@ https://{도메인}/user/mail
     "email":"이메일주소",
 }
 ```
-# POST 유저 이메일 인증
+# POST 유저 이메일 인증(회원가입에서 사용 안함)
 
 ```ruby
 https://{도메인}/user/mail-auth
