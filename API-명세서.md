@@ -28,7 +28,7 @@ pageNumber | 1부터 시작 ~n , 요청했는데 빈 배열이 오면 데이터�
 # POST 유저 로그인
 
 ```ruby
-https://{도메인}/user
+https://{도메인}/user/login
 
 ```
 
