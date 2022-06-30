@@ -16,7 +16,7 @@ https://{도메인}/user/link
 
 # GET 유저 글(토핑) 가져오기
 ```ruby
-https://{도메인}/user/{pageNumber}/:{_id}
+https://{도메인}/article/{pageNumber}/:{_id}
 
 ```
 
@@ -162,7 +162,7 @@ https://{도메인}/user/random
 # POST 빙수 글 쓰기
 
 ```ruby
-https://{도메인}/article
+https://{도메인}/article/register
 
 ```
 
@@ -172,10 +172,10 @@ https://{도메인}/article
 
 ```Json
 {
-    "uniqueNumber":"빙수 주인 hashId값",
+    "uniqueNumber":"빙수 주인_id 값",
     "nickName":"이름",
     "content":"글내용",
-    "toppingImage":"토핑이미지 s3주소",
+    "toppingImage":"토핑이미지 asset 내부 주소",
 }
 ```
 
