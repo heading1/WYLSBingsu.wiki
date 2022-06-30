@@ -115,7 +115,7 @@ https://{도메인}/user/password-auth
     "emailAuthNumber":"인증번호",
 }
 ```
-# POST 유저 이메일 발송(패스워드 인증 관련 - 이메일 중복 체크 X)
+# POST 유저 이메일 발송 (패스워드 인증 관련 - 이메일 중복 체크 X)
 
 ```ruby
 https://{도메인}/user/password-mail
@@ -131,7 +131,7 @@ https://{도메인}/user/password-mail
     "email":"이메일주소",
 }
 ```
-# POST 유저 이메일 발송 (회원가입에서 사용 - 이메일 중복 체크)
+# POST 유저 이메일 발송 (회원가입에서 사용 - 이메일 중복 체크 O)
 
 ```ruby
 https://{도메인}/user/mail
@@ -147,7 +147,7 @@ https://{도메인}/user/mail
     "email":"이메일주소",
 }
 ```
-# POST 유저 이메일 인증(회원가입에서 사용 안함 - password 인증에서 사용)
+# POST 유저 이메일 인증 (password 인증에서 사용)
 
 ```ruby
 https://{도메인}/user/mail-auth
