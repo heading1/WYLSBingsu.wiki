@@ -27,14 +27,14 @@ pageNumber | 1부터 시작 ~n , 요청했는데 빈 배열이 오면 데이터�
 
 # GET 글 상세내용 가져오기
 ```ruby
-https://{도메인}/article/detail/:{_id}
+https://{도메인}/article/detail/tail/:{_id}
 
 ```
 
 파라미터 |  
 -- | --
 _id | 해당 글 _id 값
-
+비고| 7월 23일00시가 되지 않으면 그때까지 얼마나 남아있는지 메세지를 던져줌, 원래라면 content 값을 보내줌.
 
 # POST 유저 로그인
 
