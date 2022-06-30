@@ -158,23 +158,6 @@ https://{도메인}/user/mail
     "email":"이메일주소",
 }
 ```
-# POST 유저 이메일 인증 (password 인증에서 사용)
-
-```ruby
-https://{도메인}/user/mail-auth
-
-```
-
-파라미터 |  
--- | --
-없음 | 없음
-
-```Json
-{
-    "email":"이메일주소",
-    "emailAuthNumber":"이메일 인증번호",
-}
-```
 # GET 랜덤 유저 방문
 
 ```ruby
