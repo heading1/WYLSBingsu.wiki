@@ -16,13 +16,13 @@ https://{도메인}/user/link
 
 # GET 유저 글(토핑) 가져오기
 ```ruby
-https://{도메인}/user/{hashId}/{pageNumber}
+https://{도메인}/user/{pageNumber}/:{_id}
 
 ```
 
 파라미터 |  
 -- | --
-hashId | hash화된 유저 _id 값
+_id | 유저 _id 값
 pageNumber | 1부터 시작 ~n , 요청했는데 빈 배열이 오면 데이터가 없는 것
 
 # POST 유저 로그인
