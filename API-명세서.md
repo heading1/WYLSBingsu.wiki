@@ -25,6 +25,17 @@ https://{도메인}/article/{pageNumber}/:{_id}
 _id | 유저 _id 값
 pageNumber | 1부터 시작 ~n , 요청했는데 빈 배열이 오면 데이터가 없는 것
 
+# GET 글 상세내용 가져오기
+```ruby
+https://{도메인}/article/detail/:{_id}
+
+```
+
+파라미터 |  
+-- | --
+_id | 해당 글 _id 값
+
+
 # POST 유저 로그인
 
 ```ruby
