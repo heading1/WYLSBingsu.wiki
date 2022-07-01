@@ -168,7 +168,7 @@ https://{도메인}/user/random
 파라미터 |  
 -- | --
 없음 | 없음
-# GET 유저 정보 조회
+# GET 빙수 주인 닉네임 조회
 
 ```ruby
 https://{도메인}/user/info:{_id}
@@ -177,7 +177,7 @@ https://{도메인}/user/info:{_id}
 
 파라미터 |  
 -- | --
-_id | 해당 빙수 _id 값
+_id | 해당 빙수 주인 _id 값
 # POST 빙수 글 쓰기
 
 ```ruby
