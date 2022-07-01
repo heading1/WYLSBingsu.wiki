@@ -171,7 +171,7 @@ https://{도메인}/user/random
 # GET 빙수 주인 닉네임 조회
 
 ```ruby
-https://{도메인}/user/info:{_id}
+https://{도메인}/user/info/{_id}
 
 ```
 
