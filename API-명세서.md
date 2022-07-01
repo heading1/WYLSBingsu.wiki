@@ -171,14 +171,13 @@ https://{도메인}/user/random
 # GET 유저 정보 조회
 
 ```ruby
-https://{도메인}/user/info:_id
+https://{도메인}/user/info:{_id}
 
 ```
 
 파라미터 |  
-_id | 빙수 주인의 objectId 
-없음 | 없음
-
+-- | --
+_id | 해당 빙수 _id 값
 # POST 빙수 글 쓰기
 
 ```ruby
