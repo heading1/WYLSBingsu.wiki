@@ -1,5 +1,6 @@
 # 나랑 빙수 먹을래?
-<img width="1000" alt="Simple Mockup Free Scene" src="https://user-images.githubusercontent.com/83265848/176830773-09580c99-bc46-4cf4-82fc-e5ea75f95b64.png">
+<img width="1000" alt="Simple Mockup Free Scene (2)" src="https://user-images.githubusercontent.com/83265848/176831835-42e1bb08-0e91-40a2-a3c6-5e0b9d5662f8.png">
+
 
 ## 팀 구조
 
