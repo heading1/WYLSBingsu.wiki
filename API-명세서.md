@@ -54,7 +54,7 @@ https://{도메인}/user/login
     "password":"비밀번호",
 }
 ```
-# POST 유저 로그아웃
+# GET 유저 로그아웃
 
 ```ruby
 https://{도메인}/user/logout
