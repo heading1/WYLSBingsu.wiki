@@ -16,9 +16,8 @@
 ## Responsibilities
 
 ### 정진우
-
+- [x] Bingact 구현 및 React, Typescript로 마이그레이션
 - [x] Webpack,babel 설정 파일 작성
-- [x] Bingact 구현
 - [x] 로딩 컴포컨트 구현
 - [x] 알림 모달 컴포넌트 구현
 - [x] 메인 페이지 구현
